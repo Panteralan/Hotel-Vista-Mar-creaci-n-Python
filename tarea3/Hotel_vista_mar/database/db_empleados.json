@@ -1,0 +1,42 @@
+[
+    {
+        "id": 1,
+        "nombre": "Dmitri Ivanov",
+        "salario": 1200
+    },
+    {
+        "id": 2,
+        "nombre": "Tatiana Petrovna",
+        "salario": 1200
+    },
+    {
+        "id": 3,
+        "nombre": "Oleh Shevchenko",
+        "salario": 1200
+    },
+    {
+        "id": 4,
+        "nombre": "Kateryna Bondarenko",
+        "salario": 1200
+    },
+    {
+        "id": 5,
+        "nombre": "Hans M\u00fcller",
+        "salario": 1200
+    },
+    {
+        "id": 6,
+        "nombre": "John Williams",
+        "salario": 1200
+    },
+    {
+        "id": 7,
+        "nombre": "Emily Johnson",
+        "salario": 1200
+    },
+    {
+        "id": 8,
+        "nombre": "Michael Smith",
+        "salario": 1200
+    }
+]

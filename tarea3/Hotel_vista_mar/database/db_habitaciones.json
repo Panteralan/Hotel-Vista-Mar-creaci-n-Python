@@ -1,0 +1,182 @@
+[
+    {
+        "numero": 101,
+        "tipo": "simple",
+        "estado": "disponible"
+    },
+    {
+        "numero": 102,
+        "tipo": "simple",
+        "estado": "disponible"
+    },
+    {
+        "numero": 103,
+        "tipo": "simple",
+        "estado": "disponible"
+    },
+    {
+        "numero": 104,
+        "tipo": "simple",
+        "estado": "disponible"
+    },
+    {
+        "numero": 105,
+        "tipo": "simple",
+        "estado": "disponible"
+    },
+    {
+        "numero": 106,
+        "tipo": "simple",
+        "estado": "disponible"
+    },
+    {
+        "numero": 107,
+        "tipo": "simple",
+        "estado": "disponible"
+    },
+    {
+        "numero": 108,
+        "tipo": "simple",
+        "estado": "disponible"
+    },
+    {
+        "numero": 109,
+        "tipo": "simple",
+        "estado": "disponible"
+    },
+    {
+        "numero": 201,
+        "tipo": "siemple",
+        "estado": "disponible"
+    },
+    {
+        "numero": 202,
+        "tipo": "siemple",
+        "estado": "disponible"
+    },
+    {
+        "numero": 203,
+        "tipo": "siemple",
+        "estado": "disponible"
+    },
+    {
+        "numero": 204,
+        "tipo": "siemple",
+        "estado": "disponible"
+    },
+    {
+        "numero": 205,
+        "tipo": "siemple",
+        "estado": "disponible"
+    },
+    {
+        "numero": 206,
+        "tipo": "siemple",
+        "estado": "disponible"
+    },
+    {
+        "numero": 207,
+        "tipo": "siemple",
+        "estado": "disponible"
+    },
+    {
+        "numero": 208,
+        "tipo": "siemple",
+        "estado": "disponible"
+    },
+    {
+        "numero": 209,
+        "tipo": "siemple",
+        "estado": "disponible"
+    },
+    {
+        "numero": 301,
+        "tipo": "doble",
+        "estado": "disponible"
+    },
+    {
+        "numero": 302,
+        "tipo": "doble",
+        "estado": "disponible"
+    },
+    {
+        "numero": 303,
+        "tipo": "doble",
+        "estado": "disponible"
+    },
+    {
+        "numero": 304,
+        "tipo": "doble",
+        "estado": "disponible"
+    },
+    {
+        "numero": 305,
+        "tipo": "doble",
+        "estado": "disponible"
+    },
+    {
+        "numero": 306,
+        "tipo": "doble",
+        "estado": "disponible"
+    },
+    {
+        "numero": 307,
+        "tipo": "doble",
+        "estado": "disponible"
+    },
+    {
+        "numero": 308,
+        "tipo": "doble",
+        "estado": "disponible"
+    },
+    {
+        "numero": 309,
+        "tipo": "doble",
+        "estado": "disponible"
+    },
+    {
+        "numero": 401,
+        "tipo": "doble",
+        "estado": "disponible"
+    },
+    {
+        "numero": 402,
+        "tipo": "doble",
+        "estado": "disponible"
+    },
+    {
+        "numero": 403,
+        "tipo": "doble",
+        "estado": "disponible"
+    },
+    {
+        "numero": 404,
+        "tipo": "doble",
+        "estado": "disponible"
+    },
+    {
+        "numero": 405,
+        "tipo": "doble",
+        "estado": "disponible"
+    },
+    {
+        "numero": 406,
+        "tipo": "doble",
+        "estado": "disponible"
+    },
+    {
+        "numero": 407,
+        "tipo": "doble",
+        "estado": "disponible"
+    },
+    {
+        "numero": 408,
+        "tipo": "doble",
+        "estado": "disponible"
+    },
+    {
+        "numero": 409,
+        "tipo": "doble",
+        "estado": "disponible"
+    }
+]

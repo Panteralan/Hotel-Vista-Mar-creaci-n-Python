@@ -1,0 +1,38 @@
+[
+    {
+        "ID": 9975,
+        "fecha_prestamo": "2025-07-12",
+        "fecha_devolucion": "2025-07-19",
+        "estado": 1,
+        "lector": {
+            "nombre": "Belen Di Esteffano",
+            "email": "beludist@gmail.com"
+        },
+        "libros": [
+            {
+                "ISBN": "1203",
+                "titulo": "Robotica IBM"
+            }
+        ]
+    },
+    {
+        "ID": 6761,
+        "fecha_prestamo": "2025-07-12",
+        "fecha_devolucion": "2025-07-19",
+        "estado": 1,
+        "lector": {
+            "nombre": "Macarena Almeida",
+            "email": "macaalmeida@gmail.com"
+        },
+        "libros": [
+            {
+                "ISBN": "1203",
+                "titulo": "Robotica IBM"
+            },
+            {
+                "ISBN": "3276",
+                "titulo": "Arquitectura de Computadoras"
+            }
+        ]
+    }
+]

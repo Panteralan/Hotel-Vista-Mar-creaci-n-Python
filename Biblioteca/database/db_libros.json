@@ -1,0 +1,16 @@
+[
+    {
+        "ISBN": "12",
+        "titulo": "TTTT",
+        "autor": "uuuu",
+        "anio_publicacion": "2023",
+        "estado": 1
+    },
+    {
+        "ISBN": "123",
+        "titulo": "ewrsdf",
+        "autor": "rr",
+        "anio_publicacion": "3333",
+        "estado": 1
+    }
+]
